@@ -1,0 +1,66 @@
+h1 {
+    color: white;
+    font-size: 30px;
+}
+
+body {
+    background-color: #290771;
+    color: white;
+    text-align: center;
+    font-family:'Lucida Sans';
+    font-size: min(18px);
+    padding: 20px;
+    min-height: 100vh;
+}
+
+button {
+    border-radius: 15px;
+    color: white;
+    background-color: #3c0ee4;
+    border: 2px solid #16043e;
+    text-align: center;
+    font-family:'Lucida Sans';
+    font-size: 14px;
+    cursor: grab;
+    padding: 8px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+#tree {
+    position: relative;
+    width: fit-content;
+    margin: 16px auto;
+}
+
+#treeImg {
+    display: block;
+    width: 300px;
+    max-width: 80vw;
+    height: auto;
+}
+
+#tree.placing {
+    outline: 3px dashed gold;
+}
+
+.outline {
+    background: transparent;
+    color: inherit;
+}
+
+.gift {
+    position: absolute;
+    width: 10%;
+    transform: translate(-50%, -50%);
+}
+
+.gift:hover {
+    transform: translate(-50%, -50%) scale(1.2);
+}
+
+#tree.placing .gift {
+    pointer-events: none;
+}
